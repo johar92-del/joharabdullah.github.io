@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "method": "grouped_by_publication_year_using_scopus_search",
   "citationsByYear": {
     "2020": 260,
     "2022": 180,
     "2023": 569,
-    "2024": 1147,
+    "2024": 1148,
     "2025": 518,
-    "2026": 23,
+    "2026": 24,
     "2027": 0
   },
   "data": [
@@ -25,7 +25,7 @@
     },
     {
       "year": 2024,
-      "citations": 1147
+      "citations": 1148
     },
     {
       "year": 2025,
@@ -33,7 +33,7 @@
     },
     {
       "year": 2026,
-      "citations": 23
+      "citations": 24
     },
     {
       "year": 2027,
